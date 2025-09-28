@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAteriNgz</title>
+    <link rel="stylesheet" href="./CSS/register.css">
+    <link rel="icon" href="https://i.pinimg.com/originals/4e/95/ff/4e95ff2406e7914e70cbbba6dd9c51d2.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="title">Registration</div>
+        <form action="#">
+            <div class="user-details">
+                <div class="input-box">
+                    <span class="details">Full Name</span>
+                    <input type="text" placeholder="Enter your name" id="name-data" required>
+                    <p id="error-name"></p>
+                </div>
+                <div class="input-box">
+                    <span class="details">Email Address</span>
+                    <input type="text" placeholder="Enter your email address" id="email-data" required>
+                    <p id="error-email"></p>
+                </div>
+                <div class="input-box">
+                    <span class="details">Address</span>
+                    <input type="text" placeholder="Enter your address" id="address-data" required>
+                    <p id="error-address"></p>
+                </div>
+                <div class="input-box">
+                    <span class="details">Date Of Birth</span>
+                    <input type="date" id="dob-data" required>
+                    <p id="error-dob"></p>
+                </div>
+                <div class="input-box">
+                    <span class="details">Password</span>
+                    <input type="password" placeholder="Enter your password" id="password-data" required>
+                    <p id="error-password"></p>
+                </div>
+                <div class="input-box">
+                    <span class="details">Confirm Password</span>
+                    <input type="password" placeholder="Confirm your password" id="conf-password-data" required>
+                    <p id="error-conf-password"></p>
+                </div>
+            </div>
+            <div class="gender-details">
+                <input type="radio" name="gender" id="dot-1" value="male">
+                <input type="radio" name="gender" id="dot-2" value="female">
+                <input type="radio" name="gender" id="dot-3" value="prefer_not_to_say">
+                <span class="gender-title">Gender</span>
+                <div class="category">
+                    <label for="dot-1">
+                        <span class="dot one"></span>
+                        <span class="gender">Male</span>
+                    </label>
+                    <label for="dot-2">
+                        <span class="dot two"></span>
+                        <span class="gender">Female</span>
+                    </label>
+                    <label for="dot-3">
+                        <span class="dot three"></span>
+                        <span class="gender">Prefer not to say</span>
+                    </label>
+                </div>
+                <p id="error-gender"></p>
+            </div>
+            <div class="checkbox-container">
+                <input type="checkbox" id="agreement" required>
+                <label>You must accept the EULA</label>
+            </div>
+            <div class="button">
+                <button type="button" onclick="validationForm()">Register</button>
+            </div>
+        </form>
+    </div>
+</body>
+<script src="./JS/validation.js"></script>
+</html>

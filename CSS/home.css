@@ -1,0 +1,337 @@
+/* All */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    transition: all 0.3s ease;
+}
+/* NavBar */
+.hambur{
+    display: none;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0 100px;
+    background-color: #FFD1DC;
+}
+
+.header ul{
+    display: flex;
+    align-items: center;
+}
+.header ul li {
+    padding: 0 25px;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    transition: color 0.3s ease;
+}
+
+.header ul li:hover{
+    color: #DA626C;
+}
+
+.navbar ul li{
+    padding: 0 25px;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "Poppins",sans-serif;
+}
+/* Main Section */
+.home-page{
+    background-color: #faf4f4;
+    padding: 0 7vw;
+}
+
+.main-part{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap-reverse;
+    padding-bottom: 50px;
+}
+
+.main-part div:nth-child(2){
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.main-part div:nth-child(1){
+    padding-top: 20px;
+    flex: 1;
+    font-size: 27px;
+    font-family: 'Poppins',sans-serif;
+}
+
+.main-part div:nth-child(1) p{
+    font-size: 17px;
+    padding: 20px 0;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.home-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.menu-button{
+    background-color: #df1178;
+    border-radius: 120px;
+    box-shadow: 0 10px 10px #c21f58;
+    font-size: 16px;
+    font-family: 'Poppins',sans-serif;
+    padding: 15px 25px;
+    color: white;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.Food-Offer{
+    padding-top: 20px;
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 20px;
+}
+
+.Food-Offer h2{
+    color: #fc24a2;
+}
+
+.promo{
+    background-color: white;
+    border-radius: 30px;
+    
+}
+
+.fooditem{
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.item{
+    width: 300px;
+    padding: 30px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+}
+.item:hover {
+    transform: translateY(-10px);
+}
+
+.item img{
+    height: 200px;
+    margin-bottom: 15px;
+}
+
+.item h3{
+    font-family: 'Georgia', serif;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.item h4{
+    text-align: center;
+    padding-top: 20px;
+    font-size: 20px;
+}
+
+.original-price{
+    text-decoration: line-through;
+    margin-right: 10px;
+    color: #888;
+}
+
+.discount-price{
+    color: #d9534f;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+@media(max-height:800px){
+    footer{
+        position: static;
+    }
+}
+.footer-dist{
+    background-color: #d22945;
+    box-sizing: border-box;
+    widows: 100%;
+    text-align: left;
+    font: bold 16px sans-serif;
+    padding: 50px 50px 60px 50px;
+}
+.footer-dist .footer-left, .footer-dist .footer-center, .footer-dist .footer-right{
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+}
+.footer-dist .footer-left{
+    width: 30%;
+}
+.footer-dist h3{
+    color: white;
+    margin: 0%; 
+    font: normal 36px 'cookie',cursive; 
+}
+.footer-dist .footer-links{
+    color: white;
+    margin: 20px 0 12px;
+}
+.footer-links a{
+    display: inline-block;
+    text-decoration: none;
+    color: inherit;
+}
+.footer-company{
+    color: white;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0;
+}
+.footer-center{
+    width: 35%;
+    margin-top: 10px;
+}
+.footer-center i{
+    color: white;
+    font-size: 20px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 42px;
+    margin: 10px 15px;
+    vertical-align: middle;
+}
+.footer-center p{
+    display: inline-block;
+    color:white;
+    vertical-align: middle;
+    margin: 0;
+}
+.footer-dist .footer-right{
+    width: 30%;
+}
+.footer-company-about{
+    color:white;
+    font-size: 13px;
+    font-weight: normal;
+    margin: 0;
+}
+.footer-company-about span{
+    display: block;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.footer-icons{
+    margin-top: 25px;
+}
+.footer-icons i{
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    border-radius: 2px;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-right: 3px;
+    margin-bottom: 5px;
+}
+.footer-icons i:hover{
+    color: rgb(96, 96, 254);
+}
+.footer-links a:hover{
+    color: rgb(96, 96, 254);
+}
+
+@media(max-width:1050px){
+    .hambur{
+        display: block;
+        cursor: pointer;
+    }
+    .hambur .line{
+        width: 30px;
+        height: 2px;
+        background: black;
+        margin: 6px 0;
+    }
+    .navbar{
+        height: 0;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        width: 100vw;
+        background: #fde1e1;
+        overflow: hidden;
+    }
+    .navbar.active{
+        height: 320px;
+    }
+    .navbar.active ul{
+        opacity: 1;
+    }
+    .header{
+        padding: 0 25px;
+    }
+
+    .navbar ul{
+        display: block;
+        width: fit-content;
+        text-align: center;
+        margin: 30px auto;
+        opacity: 0;
+    }
+    .navbar ul a li{
+        margin-bottom: 40px;
+    }
+
+    .main-part{
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-part div:nth-child(1){
+        order: 2;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+        
+    }
+
+    .main-part div:nth-child(2){
+        order: 1;
+        width: 100%;
+        padding-top: 50;
+    }
+}
+@media(max-width:1000px){
+    .footer-dist .footer-left, .footer-dist .footer-center, .footer-dist .footer-right{
+        display: block;
+        width: 100%;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    .footer-center i{
+        margin-left: 0;
+    }
+}
